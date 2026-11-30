@@ -1,0 +1,29 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Runtime data and user content
+backend/instance/
+backend/results.xlsx
+backend/uploads/
+uploads/
+
+# Build/dependency output
+node_modules/
+**/node_modules/
+**/dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local/editor files
+.vscode/
+.idea/
+.DS_Store

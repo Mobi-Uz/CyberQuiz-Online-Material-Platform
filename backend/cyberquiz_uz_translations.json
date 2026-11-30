@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "lang": "uz",
+    "text": "Axborot xavfsizligi nima?",
+    "option_a": "Kompyuter uskunalarini nosozliklardan himoya qilish",
+    "option_b": "Axborotni ruxsatsiz kirish va o‘zgartirishdan himoya qilish",
+    "option_c": "Tarmoqda ma’lumot uzatish tezligini nazorat qilish",
+    "option_d": "Tashkilot dasturiy ta’minotini boshqarish",
+    "correct_option": "B"
+  },
+  {
+    "id": 2,
+    "lang": "uz",
+    "text": "Qaysi parol eng ishonchli?",
+    "option_a": "Temur2026",
+    "option_b": "123456789",
+    "option_c": "Company2026",
+    "option_d": "R7#mP9!vQ2@kL5",
+    "correct_option": "D"
+  },
+  {
+    "id": 3,
+    "lang": "uz",
+    "text": "Noma’lum yuboruvchidan shubhali xat keldi. Qanday yo‘l tutish kerak?",
+    "option_a": "Ilovani alohida oynada ochish",
+    "option_b": "Xatni bir nechta hamkasbga yuborish",
+    "option_c": "Ilovani ochmaslik va xabar haqida mas’ullarga bildirish",
+    "option_d": "Yuboruvchiga shaxsini tasdiqlashni so‘rab javob yozish",
+    "correct_option": "C"
+  },
+  {
+    "id": 4,
+    "lang": "uz",
+    "text": "Minimal imtiyozlar tamoyili nimani anglatadi?",
+    "option_a": "Faqat zarur resurslarga kirish huquqini berish",
+    "option_b": "Barcha xodimlarga bir xil huquqlar berish",
+    "option_c": "Bo‘limga bitta umumiy hisobdan foydalanish",
+    "option_d": "Faqat yangi xodimlar kirishini cheklash",
+    "correct_option": "A"
+  },
+  {
+    "id": 5,
+    "lang": "uz",
+    "text": "Nega turli xizmatlarda bir xil paroldan foydalanish tavsiya etilmaydi?",
+    "option_a": "Server yuklamasini oshiradi",
+    "option_b": "Dasturlarni yangilashni qiyinlashtiradi",
+    "option_c": "Hisoblar bloklanishiga olib keladi",
+    "option_d": "Bitta hisob buzilsa, boshqa hisoblar ham xavf ostida qoladi",
+    "correct_option": "D"
+  },
+  {
+    "id": 6,
+    "lang": "uz",
+    "text": "Ofisda noma’lum USB-fleshka topdingiz. Nima qilasiz?",
+    "option_a": "Uni ish kompyuteriga ulash",
+    "option_b": "Ulamaslik va mas’ul mutaxassislarga xabar berish",
+    "option_c": "Uy kompyuterida tekshirish",
+    "option_d": "Tekshirish uchun boshqa xodimga berish",
+    "correct_option": "B"
+  },
+  {
+    "id": 7,
+    "lang": "uz",
+    "text": "CIA Triad modelining uchta tarkibiy qismi qaysilar?",
+    "option_a": "Nazorat, identifikatsiya, avtorizatsiya",
+    "option_b": "Shifrlash, zaxiralash, monitoring",
+    "option_c": "Maxfiylik, yaxlitlik, mavjudlik",
+    "option_d": "Autentifikatsiya, ro‘yxatdan o‘tish, bloklash",
+    "correct_option": "C"
+  },
+  {
+    "id": 8,
+    "lang": "uz",
+    "text": "Ko‘p faktorli autentifikatsiya (MFA) nima?",
+    "option_a": "Shaxsni tasdiqlash uchun turli toifadagi omillardan foydalanish",
+    "option_b": "Bir toifadagi bir nechta paroldan foydalanish",
+    "option_c": "Parolni muntazam almashtirish",
+    "option_d": "Foydalanuvchi nomini bir nechta tizim orqali tekshirish",
+    "correct_option": "A"
+  },
+  {
+    "id": 9,
+    "lang": "uz",
+    "text": "Korporativ resurslarni ruxsatsiz kirishdan qanday yaxshiroq himoya qilish mumkin?",
+    "option_a": "Umumiy xodim hisoblaridan foydalanish",
+    "option_b": "Barcha bo‘limlarga doimiy kirishga ruxsat berish",
+    "option_c": "Foydalanuvchi harakatlarini qayd etishni o‘chirish",
+    "option_d": "Huquqlarni ajratish, MFA va kirishni tekshirishni qo‘llash",
+    "correct_option": "D"
+  },
+  {
+    "id": 10,
+    "lang": "uz",
+    "text": "Ma’lumotlarni zaxiralash nima uchun kerak?",
+    "option_a": "Tarmoq uskunalari ishini tezlashtirish uchun",
+    "option_b": "Yo‘qolgan ma’lumotlarni tiklash uchun",
+    "option_c": "Zararli xatlarni avtomatik bloklash uchun",
+    "option_d": "Barcha kiberhujumlarning oldini olish uchun",
+    "correct_option": "B"
+  },
+  {
+    "id": 11,
+    "lang": "uz",
+    "text": "Fishing (Phishing) nima?",
+    "option_a": "Korporativ ma’lumotlarni zaxiralash usuli",
+    "option_b": "Elektron pochtani spamdan himoya qilish usuli",
+    "option_c": "Maxfiy ma’lumotlarni qo‘lga kiritish maqsadidagi firibgarlik",
+    "option_d": "Elektron xabarlarni shifrlash texnologiyasi",
+    "correct_option": "C"
+  },
+  {
+    "id": 12,
+    "lang": "uz",
+    "text": "Qaysi belgi fishing xatini ko‘rsatishi mumkin?",
+    "option_a": "Yuboruvchining noodatiy manzili va shubhali havola",
+    "option_b": "Yuboruvchining korporativ imzosi mavjudligi",
+    "option_c": "Xatda ilova yo‘qligi",
+    "option_d": "Imzoda yuboruvchining lavozimi ko‘rsatilishi",
+    "correct_option": "A"
+  },
+  {
+    "id": 13,
+    "lang": "uz",
+    "text": "Rahbar elektron pochta orqali xodimlarning shaxsiy ma’lumotlarini zudlik bilan yuborishni so‘radi. Nima qilasiz?",
+    "option_a": "Ma’lumotlarni ko‘rsatilgan manzilga yuborish",
+    "option_b": "Shaxsiy messenjer orqali yuborish",
+    "option_c": "Ma’lumotlarning faqat bir qismini yuborish",
+    "option_d": "So‘rovni oldindan ma’lum, ishonchli aloqa kanali orqali tasdiqlash",
+    "correct_option": "D"
+  },
+  {
+    "id": 14,
+    "lang": "uz",
+    "text": "Havolaga o‘tishdan oldin uning manzilini nega tekshirish kerak?",
+    "option_a": "Yuklanadigan sahifa hajmini bilish uchun",
+    "option_b": "Soxta saytga kirib qolmaslik uchun",
+    "option_c": "Internet ulanish tezligini tekshirish uchun",
+    "option_d": "Brauzer versiyasini aniqlash uchun",
+    "correct_option": "B"
+  },
+  {
+    "id": 15,
+    "lang": "uz",
+    "text": "Email Spoofing nima?",
+    "option_a": "Keraksiz xatlarni avtomatik filtrlash",
+    "option_b": "Elektron xabarlarni shifrlash",
+    "option_c": "Elektron xat yuboruvchisi manzilini soxtalashtirish",
+    "option_d": "Xatlarni boshqa papkaga yo‘naltirish",
+    "correct_option": "C"
+  },
+  {
+    "id": 16,
+    "lang": "uz",
+    "text": "SPF, DKIM va DMARC nima uchun ishlatiladi?",
+    "option_a": "Yuboruvchini tekshirish va domenni soxtalashtirishdan himoyalash",
+    "option_b": "Xat yetkazilish tezligini oshirish",
+    "option_c": "Ilovalarni avtomatik shifrlash",
+    "option_d": "Kiruvchi xabarlar hajmini cheklash",
+    "correct_option": "A"
+  },
+  {
+    "id": 17,
+    "lang": "uz",
+    "text": "Korporativ parolingizni shubhali saytga kiritib qo‘ydingiz. Nima qilish kerak?",
+    "option_a": "Ishni davom ettirib, keyin pochtani tekshirish",
+    "option_b": "Brauzer tarixini o‘chirib, kompyuterni qayta yuklash",
+    "option_c": "Kirish bildirishnomalarini o‘chirish",
+    "option_d": "Parolni almashtirish va ehtimoliy buzilish haqida xabar berish",
+    "correct_option": "D"
+  },
+  {
+    "id": 18,
+    "lang": "uz",
+    "text": "Spear Phishing (maqsadli fishing) hujumini qanday yaxshiroq aniqlash mumkin?",
+    "option_a": "Faqat grammatik xatolarni tekshirish",
+    "option_b": "Yuboruvchi, kontekst, havolalar va ilovalarni tekshirish",
+    "option_c": "Ilovani boshqa brauzerda ochish",
+    "option_d": "Xat hajmini oldingi xatlar bilan solishtirish",
+    "correct_option": "B"
+  },
+  {
+    "id": 19,
+    "lang": "uz",
+    "text": "Noma’lum yuboruvchining hujjatida makroslarni yoqish nimasi bilan xavfli?",
+    "option_a": "Monitor sozlamalarini o‘zgartirishi mumkin",
+    "option_b": "Barcha hujjatlarni o‘chirishi mumkin",
+    "option_c": "Zararli kodni ishga tushirishi mumkin",
+    "option_d": "Tarmoq ulanishini o‘chirishi mumkin",
+    "correct_option": "C"
+  },
+  {
+    "id": 20,
+    "lang": "uz",
+    "text": "Business Email Compromise (BEC) hujumi nimasi bilan tavsiflanadi?",
+    "option_a": "Pochta serverini ortiqcha yuklash",
+    "option_b": "Yozishmalarni avtomatik bloklash",
+    "option_c": "Pochta qutisidan xatlarni o‘chirish",
+    "option_d": "Xodimlarni aldash uchun soxta yoki buzib kirilgan pochtadan foydalanish",
+    "correct_option": "D"
+  },
+  {
+    "id": 21,
+    "lang": "uz",
+    "text": "Bank xodimi sifatida tanishtirgan noma’lum qo‘ng‘iroq qiluvchi SMS-kodni so‘radi. Nima qilasiz?",
+    "option_a": "F.I.Sh. tekshirilgach kodni aytish",
+    "option_b": "Kodning bir qismini aytish",
+    "option_c": "Suhbatni tugatish va kodni bermaslik",
+    "option_d": "Aytilgan raqamga qayta qo‘ng‘iroq qilish",
+    "correct_option": "C"
+  },
+  {
+    "id": 22,
+    "lang": "uz",
+    "text": "Ijtimoiy muhandislik (Social Engineering) nima?",
+    "option_a": "Ma’lumot yoki kirish huquqini olish uchun odamga psixologik ta’sir o‘tkazish",
+    "option_b": "Korporativ ijtimoiy tarmoqlarni ishlab chiqish",
+    "option_c": "Kompyuter ishini tezlashtirish usuli",
+    "option_d": "Ma’lumotlarni zaxiralash usuli",
+    "correct_option": "A"
+  },
+  {
+    "id": 23,
+    "lang": "uz",
+    "text": "Telefon orqali texnik yordam o‘zini tanishtirib, masofadan boshqarish dasturini o‘rnatishni so‘radi. Nima qilasiz?",
+    "option_a": "Qo‘ng‘iroq qiluvchi lavozimini bilsa, dasturni o‘rnatish",
+    "option_b": "Uni shaxsiy kompyuterga o‘rnatish",
+    "option_c": "Cheklangan muddatga kirish berish",
+    "option_d": "So‘rovni rasmiy texnik yordam kanali orqali tekshirish",
+    "correct_option": "D"
+  },
+  {
+    "id": 24,
+    "lang": "uz",
+    "text": "Soxta havolalar yuboriladigan SMS orqali firibgarlik hujumi qanday ataladi?",
+    "option_a": "Vishing",
+    "option_b": "Smishing",
+    "option_c": "Pharming",
+    "option_d": "DNS spoofing",
+    "correct_option": "B"
+  },
+  {
+    "id": 25,
+    "lang": "uz",
+    "text": "Vishing nima?",
+    "option_a": "Soxta saytlar orqali firibgarlik",
+    "option_b": "USB orqali zararli dastur tarqatish",
+    "option_c": "Telefon qo‘ng‘iroqlari orqali firibgarlik",
+    "option_d": "IP-manzilni soxtalashtirish",
+    "correct_option": "C"
+  },
+  {
+    "id": 26,
+    "lang": "uz",
+    "text": "Ijtimoiy muhandislik hujumlarida ko‘pincha qanday usul ishlatiladi?",
+    "option_a": "Shoshilinchlik, qo‘rquv yoki bosim hissini uyg‘otish",
+    "option_b": "Operativ xotira hajmini oshirish",
+    "option_c": "Ekran aniqligini o‘zgartirish",
+    "option_d": "Tarmoq trafikini optimallashtirish",
+    "correct_option": "A"
+  },
+  {
+    "id": 27,
+    "lang": "uz",
+    "text": "Qo‘ng‘iroq qiluvchi rahbarning ovoziga o‘xshab, maxfiy ma’lumotlarni so‘rayapti. Nima qilasiz?",
+    "option_a": "Ovoz tanish bo‘lsa, ma’lumotni berish",
+    "option_b": "So‘rovni mustaqil korporativ kanal orqali tasdiqlash",
+    "option_c": "Ma’lumotlarni shaxsiy messenjerga yuborish",
+    "option_d": "Ma’lumotni faqat og‘zaki aytish",
+    "correct_option": "B"
+  },
+  {
+    "id": 28,
+    "lang": "uz",
+    "text": "SIM Swap nima?",
+    "option_a": "Abonentning o‘zi SIM-kartasini almashtirishi",
+    "option_b": "Kontaktlarni SIM-kartalar orasida ko‘chirish",
+    "option_c": "Tarif rejasini o‘zgartirish",
+    "option_d": "SIM-kartani almashtirish orqali telefon raqamini firibgarlik yo‘li bilan egallash",
+    "correct_option": "D"
+  },
+  {
+    "id": 29,
+    "lang": "uz",
+    "text": "SMS orqali kirishni tasdiqlashda SIM Swap nima uchun xavfli?",
+    "option_a": "SMSlar avtomatik o‘chib ketadi",
+    "option_b": "SIM internetni qo‘llamay qoladi",
+    "option_c": "Hujumchi tasdiqlash kodlarini olishi mumkin",
+    "option_d": "Telefon barcha kiruvchi qo‘ng‘iroqlarni bloklaydi",
+    "correct_option": "C"
+  },
+  {
+    "id": 30,
+    "lang": "uz",
+    "text": "SIM-kartani firibgarlik yo‘li bilan almashtirish xavfini qanday kamaytirish mumkin?",
+    "option_a": "Hisoblarni qo‘shimcha autentifikatsiya bilan himoyalash va SIM bilan bog‘liq amallarni nazorat qilish",
+    "option_b": "Telefon raqamini ijtimoiy tarmoqlarda e’lon qilish",
+    "option_c": "Barcha xizmatlarda bitta parol ishlatish",
+    "option_d": "Smartfon ekran qulфini o‘chirish",
+    "correct_option": "A"
+  },
+  {
+    "id": 31,
+    "lang": "uz",
+    "text": "Parol komprometatsiyasi alomati bo‘lmasa, uni qachon almashtirish kerak?",
+    "option_a": "Qoidalardan qat’i nazar, har hafta",
+    "option_b": "Korporativ siyosat bo‘yicha; komprometatsiya bo‘lsa darhol",
+    "option_c": "Faqat yangi kompyuter sotib olinganda",
+    "option_d": "Ma’lumot sizib chiqqanidan keyin ham almashtirmaslik",
+    "correct_option": "B"
+  },
+  {
+    "id": 32,
+    "lang": "uz",
+    "text": "Parollar menejeri nima?",
+    "option_a": "Internet tezligini oshiruvchi dastur",
+    "option_b": "Viruslarni o‘chiruvchi xizmat",
+    "option_c": "Parollarni xavfsiz saqlash va boshqarish vositasi",
+    "option_d": "Fayllarni zaxiralash vositasi",
+    "correct_option": "C"
+  },
+  {
+    "id": 33,
+    "lang": "uz",
+    "text": "Nega parolni hamkasbga berish mumkin emas?",
+    "option_a": "Tizimdagi amallarni kim bajarganini aniqlash qiyinlashadi",
+    "option_b": "Tarmoq tezligini oshiradi",
+    "option_c": "Hisobni avtomatik o‘chiradi",
+    "option_d": "Brauzer sozlamalarini o‘zgartiradi",
+    "correct_option": "A"
+  },
+  {
+    "id": 34,
+    "lang": "uz",
+    "text": "Ikkinchi autentifikatsiya faktoriga qaysi biri misol bo‘ladi?",
+    "option_a": "O‘sha parolni qayta kiritish",
+    "option_b": "Foydalanuvchi nomini kiritish",
+    "option_c": "Interfeys tilini tanlash",
+    "option_d": "Bir martalik kod yoki apparat xavfsizlik kaliti",
+    "correct_option": "D"
+  },
+  {
+    "id": 35,
+    "lang": "uz",
+    "text": "O‘zingiz kirmagan bo‘lsangiz ham kirishni tasdiqlash so‘rovi keldi. Nima qilasiz?",
+    "option_a": "So‘rovni tasdiqlash",
+    "option_b": "So‘rovni rad etish va bu haqda xabar berish",
+    "option_c": "Kompyuterni qayta yuklash",
+    "option_d": "Kodni hamkasbga yuborish",
+    "correct_option": "B"
+  },
+  {
+    "id": 36,
+    "lang": "uz",
+    "text": "Password Spraying hujumi nima?",
+    "option_a": "Bitta hisob uchun ko‘plab parollarni sinash",
+    "option_b": "Tarmoq orqali parolni tutib olish",
+    "option_c": "Bir nechta hisobga oz sonli ommabop parollar bilan kirishga urinish",
+    "option_d": "Foydalanuvchi parollarini avtomatik almashtirish",
+    "correct_option": "C"
+  },
+  {
+    "id": 37,
+    "lang": "uz",
+    "text": "Brute Force usulida parol topishga urinish xavfini qanday kamaytirish mumkin?",
+    "option_a": "Muvaffaqiyatsiz urinishlar sonini cheklash va qo‘shimcha himoyalarni qo‘llash",
+    "option_b": "Xodimlar uchun bir xil parol ishlatish",
+    "option_c": "Kirish jurnalini o‘chirish",
+    "option_d": "Tizimdagi foydalanuvchilar sonini oshirish",
+    "correct_option": "A"
+  },
+  {
+    "id": 38,
+    "lang": "uz",
+    "text": "Nega apparat xavfsizlik kalitlari SMS-kodlardan ishonchliroq bo‘lishi mumkin?",
+    "option_a": "Ular sozlashsiz barcha xizmatlarda ishlaydi",
+    "option_b": "Bitta paroldan foydalanishga imkon beradi",
+    "option_c": "Zararli dasturlarni avtomatik o‘chiradi",
+    "option_d": "Kriptografik tekshiruvdan foydalanadi va fishingga chidamli",
+    "correct_option": "D"
+  },
+  {
+    "id": 39,
+    "lang": "uz",
+    "text": "Pass-the-Hash nima?",
+    "option_a": "Unutilgan parolni tiklash usuli",
+    "option_b": "Fayllarni uzatish usuli",
+    "option_c": "Asl parolni bilmasdan, uning xeshidan foydalanib tizimga kirish",
+    "option_d": "Zaxira nusxalarini shifrlash usuli",
+    "correct_option": "C"
+  },
+  {
+    "id": 40,
+    "lang": "uz",
+    "text": "Imtiyozli hisoblarni boshqarishni qanday to‘g‘ri tashkil etish kerak?",
+    "option_a": "Umumiy administrator hisobidan foydalanish",
+    "option_b": "PAM, shaxsiy hisoblar, MFA va sessiyalar nazoratini qo‘llash",
+    "option_c": "Parollarni ochiq faylda saqlash",
+    "option_d": "Barcha IT xodimlariga doimiy imtiyoz berish",
+    "correct_option": "B"
+  },
+  {
+    "id": 41,
+    "lang": "uz",
+    "text": "Shaxsiy ma’lumotlarga nimalar kiradi?",
+    "option_a": "Faqat kompaniyaning ishchi elektron pochtasi",
+    "option_b": "Faqat tashkilot nomi",
+    "option_c": "Jismoniy shaxsni aniqlash imkonini beradigan ma’lumotlar",
+    "option_d": "Faqat hammaga ochiq ma’lumotlar",
+    "correct_option": "C"
+  },
+  {
+    "id": 42,
+    "lang": "uz",
+    "text": "Ish hujjatlarini shaxsiy elektron pochtaga yuborish mumkinmi?",
+    "option_a": "Faqat qoidalarga ruxsat berilgan va himoyalangan bo‘lsa",
+    "option_b": "Ha, hujjat kichik bo‘lsa",
+    "option_c": "Ha, kechqurun yuborilsa",
+    "option_d": "Ha, yuklab olgandan keyin xat o‘chirib tashlansa",
+    "correct_option": "A"
+  },
+  {
+    "id": 43,
+    "lang": "uz",
+    "text": "Shaxsiy ma’lumotli faylni yuborishdan oldin nimalarni tekshirish kerak?",
+    "option_a": "Faqat ilova hajmini",
+    "option_b": "Faqat hujjat nomini",
+    "option_c": "Faqat fayl formatini",
+    "option_d": "Qabul qiluvchi, yuborish maqsadi, vakolat va kanalni",
+    "correct_option": "D"
+  },
+  {
+    "id": 44,
+    "lang": "uz",
+    "text": "Ma’lumotlarni minimallashtirish tamoyili nimani anglatadi?",
+    "option_a": "Barcha ma’lumotlarni cheklovsiz saqlash",
+    "option_b": "Muayyan maqsad uchun faqat zarur ma’lumotlarni yig‘ish",
+    "option_c": "Barcha ma’lumotlarni darhol o‘chirish",
+    "option_d": "Ma’lumotlarni barcha xodimlarga yuborish",
+    "correct_option": "B"
+  },
+  {
+    "id": 45,
+    "lang": "uz",
+    "text": "Maxfiy hujjat noto‘g‘ri manzilga yuborildi. Nima qilish kerak?",
+    "option_a": "Yuborilgan xatlar ichidan xatni o‘chirish",
+    "option_b": "Qabul qiluvchidan hujjatni qaytarib yuborishni so‘rash",
+    "option_c": "Incident haqida xabar berish va belgilangan tartibga amal qilish",
+    "option_d": "Qabul qiluvchining javobini kutish",
+    "correct_option": "C"
+  },
+  {
+    "id": 46,
+    "lang": "uz",
+    "text": "Saqlanayotgan maxfiy ma’lumotlarni qanday yaxshiroq himoyalash mumkin?",
+    "option_a": "Kirishni cheklash, shifrlash va jurnal yuritish",
+    "option_b": "Istalgan kompyuterda saqlash",
+    "option_c": "Faqat murakkab fayl nomidan foydalanish",
+    "option_d": "Butun bo‘limga ochiq qilish",
+    "correct_option": "A"
+  },
+  {
+    "id": 47,
+    "lang": "uz",
+    "text": "Axborot xavfsizligida DLP nimani anglatadi?",
+    "option_a": "Ma’lumot uzatishni tezlashtiruvchi tizim",
+    "option_b": "Korporativ pochtani boshqarish tizimi",
+    "option_c": "Uskunalarni zaxiralash tizimi",
+    "option_d": "Ma’lumotlar sizib chiqishining oldini olish tizimi",
+    "correct_option": "D"
+  },
+  {
+    "id": 48,
+    "lang": "uz",
+    "text": "Nega maxfiy hujjatlarni qarovsiz qoldirish mumkin emas?",
+    "option_a": "Printer yuklamasini oshiradi",
+    "option_b": "Begona shaxslar ma’lumotlarga ega bo‘lishi mumkin",
+    "option_c": "Bosib chiqarish sifatini pasaytiradi",
+    "option_d": "Kompyuter ishini sekinlashtiradi",
+    "correct_option": "B"
+  },
+  {
+    "id": 49,
+    "lang": "uz",
+    "text": "Ma’lumotlar sizib chiqishiga misol qaysi?",
+    "option_a": "Hujjatni ruxsat etilgan tizimda saqlash",
+    "option_b": "Zaxira nusxasini yaratish",
+    "option_c": "Begona shaxslarning himoyalangan ma’lumotga kirishi",
+    "option_d": "Parolni qoidalarga muvofiq almashtirish",
+    "correct_option": "C"
+  },
+  {
+    "id": 50,
+    "lang": "uz",
+    "text": "Pudratchiga korporativ tizimga kirish huquqini qanday berish kerak?",
+    "option_a": "Kirishni kelishish, huquq va muddatni cheklash, faoliyatini nazorat qilish",
+    "option_b": "Barcha bo‘limlarga doimiy kirish berish",
+    "option_c": "Umumiy hisobdan foydalanish",
+    "option_d": "Administrator parolini berish",
+    "correct_option": "A"
+  },
+  {
+    "id": 51,
+    "lang": "uz",
+    "text": "Smartfonni ruxsatsiz kirishdan qanday himoyalash mumkin?",
+    "option_a": "Ekran qulфini o‘chirish",
+    "option_b": "Oddiy grafik kalit ishlatish",
+    "option_c": "Yangilanishlarni o‘rnatmaslik",
+    "option_d": "Ishonchli PIN/parol va biometrik himoyani o‘rnatish",
+    "correct_option": "D"
+  },
+  {
+    "id": 52,
+    "lang": "uz",
+    "text": "Smartfon operatsion tizimini nega yangilab turish muhim?",
+    "option_a": "Reklamalarni ko‘paytirish uchun",
+    "option_b": "Zaifliklarni bartaraf etish va xavfsizlikni oshirish uchun",
+    "option_c": "Ilovalarni o‘chirish uchun",
+    "option_d": "Mobil internetni uzish uchun",
+    "correct_option": "B"
+  },
+  {
+    "id": 53,
+    "lang": "uz",
+    "text": "Korporativ pochtaga kirish imkoniyati bo‘lgan smartfon yo‘qoldi. Nima qilasiz?",
+    "option_a": "Mas’ullarga xabar berish, kirishni bloklash va himoya choralarini ko‘rish",
+    "option_b": "Bir necha kun kutish",
+    "option_c": "Faqat hamkasblarga aytish",
+    "option_d": "Tekshirmasdan parolni o‘zgarishsiz qoldirish",
+    "correct_option": "A"
+  },
+  {
+    "id": 54,
+    "lang": "uz",
+    "text": "Ilovalarni noma’lum manbalardan o‘rnatish qanday xavf tug‘diradi?",
+    "option_a": "Qurilma tezligini oshiradi",
+    "option_b": "Trafik sarfini kamaytiradi",
+    "option_c": "Qurilmaga zararli dastur tushishi mumkin",
+    "option_d": "Himoyani avtomatik kuchaytiradi",
+    "correct_option": "C"
+  },
+  {
+    "id": 55,
+    "lang": "uz",
+    "text": "Nega ish hujjatlarini shaxsiy messenjerlar orqali yubormaslik kerak?",
+    "option_a": "Bu har doim fayl sifatini yomonlashtiradi",
+    "option_b": "Korporativ ma’lumotlar ustidan nazorat yo‘qolishi mumkin",
+    "option_c": "Messenjerlar fayllarni qo‘llab-quvvatlamaydi",
+    "option_d": "Smartfon xizmat muddatini qisqartiradi",
+    "correct_option": "B"
+  },
+  {
+    "id": 56,
+    "lang": "uz",
+    "text": "Man-in-the-Middle (MITM) hujumi nima?",
+    "option_a": "Serverdagi ma’lumotlarni o‘chirish",
+    "option_b": "Foydalanuvchi parolini taxmin qilish",
+    "option_c": "Tarmoq uskunasini ortiqcha yuklash",
+    "option_d": "Tomonlar orasidagi ma’lumotni tutib olish yoki o‘zgartirish",
+    "correct_option": "D"
+  },
+  {
+    "id": 57,
+    "lang": "uz",
+    "text": "Noma’lum ochiq Wi-Fi tarmog‘i nega xavfli bo‘lishi mumkin?",
+    "option_a": "Trafik tutib olinishi yoki soxta Wi-Fi nuqtasi bo‘lishi mumkin",
+    "option_b": "Smartfon albatta kontaktlarini yo‘qotadi",
+    "option_c": "Tarmoq doim antivirusni o‘chiradi",
+    "option_d": "Ulanish qurilmani muqarrar zararlaydi",
+    "correct_option": "A"
+  },
+  {
+    "id": 58,
+    "lang": "uz",
+    "text": "Smartfondan maxfiy faylni qanday xavfsizroq yuborish mumkin?",
+    "option_a": "Ochiq ommaviy chat orqali",
+    "option_b": "Hamma uchun ochiq havola orqali",
+    "option_c": "Kirish nazorati mavjud, tasdiqlangan korporativ kanal orqali",
+    "option_d": "Shaxsiy kontaktlar orqali",
+    "correct_option": "C"
+  },
+  {
+    "id": 59,
+    "lang": "uz",
+    "text": "Ortiqcha ruxsatlar so‘raydigan ilova qanday xavf tug‘diradi?",
+    "option_a": "Faqat batareya sarfini oshiradi",
+    "option_b": "Asossiz ravishda ma’lumotlarni yig‘ishi va uzatishi mumkin",
+    "option_c": "Tizimni avtomatik yangilaydi",
+    "option_d": "Aloqa sifatini yaxshilaydi",
+    "correct_option": "B"
+  },
+  {
+    "id": 60,
+    "lang": "uz",
+    "text": "BYOD (shaxsiy qurilmadan ish uchun foydalanish)ni qanday xavfsiz tashkil etish mumkin?",
+    "option_a": "Cheklovsiz kirishga ruxsat berish",
+    "option_b": "Umumiy paroldan foydalanish",
+    "option_c": "Qurilmalarni nazorat qilishni o‘chirish",
+    "option_d": "Himoya talablarini belgilash va shaxsiy hamda ish ma’lumotlarini ajratish",
+    "correct_option": "D"
+  },
+  {
+    "id": 61,
+    "lang": "uz",
+    "text": "Deepfake nima?",
+    "option_a": "Zaxira nusxa yaratish dasturi",
+    "option_b": "AI yordamida yaratilgan soxta rasm, video yoki audio",
+    "option_c": "Ma’lumotlarni shifrlash usuli",
+    "option_d": "Korporativ tarmoqni himoyalash tizimi",
+    "correct_option": "B"
+  },
+  {
+    "id": 62,
+    "lang": "uz",
+    "text": "Rahbar nomidan pul o‘tkazishni so‘ragan ovozli xabarga nega darhol ishonmaslik kerak?",
+    "option_a": "Ovozli xabarlarda doim xatolar bo‘ladi",
+    "option_b": "Messenjerlar ovoz uzatmaydi",
+    "option_c": "Bunday xabarlarni qayta yuborib bo‘lmaydi",
+    "option_d": "Ovoz sun’iy yaratilgan yoki soxtalashtirilgan bo‘lishi mumkin",
+    "correct_option": "D"
+  },
+  {
+    "id": 63,
+    "lang": "uz",
+    "text": "Rahbar ishtirokidagi shubhali videoni aniqladingiz. Nima qilasiz?",
+    "option_a": "Rasmiy kanal orqali tekshirish va tasdiqlanmaguncha tarqatmaslik",
+    "option_b": "Darhol hamkasblarga yuborish",
+    "option_c": "Video sifati yaxshi bo‘lsa, ishonish",
+    "option_d": "Videoni ijtimoiy tarmoqlarga joylash",
+    "correct_option": "A"
+  },
+  {
+    "id": 64,
+    "lang": "uz",
+    "text": "Korporativ ma’lumotlarni ommaviy AI xizmatiga kiritish qanday xavf tug‘diradi?",
+    "option_a": "Xizmat hujjatlarni doim buzadi",
+    "option_b": "Xizmat hisoblarni avtomatik o‘chiradi",
+    "option_c": "Ma’lumotlar tashqi xizmatda qayta ishlanib, oshkor bo‘lishi mumkin",
+    "option_d": "Xizmat korporativ tarmoqni bloklaydi",
+    "correct_option": "C"
+  },
+  {
+    "id": 65,
+    "lang": "uz",
+    "text": "Ransomware nima?",
+    "option_a": "Parollarni boshqarish dasturi",
+    "option_b": "Ma’lumotlarni bloklaydigan yoki shifrlaydigan va to‘lov talab qiladigan zararli dastur",
+    "option_c": "Hujumlarni aniqlash tizimi",
+    "option_d": "Zaxiralash dasturi",
+    "correct_option": "B"
+  },
+  {
+    "id": 66,
+    "lang": "uz",
+    "text": "AI fishing hujumlarini qanday kuchaytirishi mumkin?",
+    "option_a": "Xatlar hajmini oshirish orqali",
+    "option_b": "Antiviruslarni avtomatik yangilash orqali",
+    "option_c": "Shubhali IP-manzillarni bloklash orqali",
+    "option_d": "Ishonarli, shaxsga mos xabarlar va soxta materiallar yaratish orqali",
+    "correct_option": "D"
+  },
+  {
+    "id": 67,
+    "lang": "uz",
+    "text": "Deepfake bo‘lishi mumkin bo‘lgan rahbarning shubhali murojaatini qanday tekshirish kerak?",
+    "option_a": "Faqat tasvir sifatiga qarash",
+    "option_b": "Faqat ovozga tayanish",
+    "option_c": "So‘rovni mustaqil, ishonchli kanal orqali tasdiqlash",
+    "option_d": "Messenjerda yuborilgan bo‘lsa, haqiqiy deb hisoblash",
+    "correct_option": "C"
+  },
+  {
+    "id": 68,
+    "lang": "uz",
+    "text": "Zero-Day zaifligi nima?",
+    "option_a": "Aniqlangan paytda hali tuzatish mavjud bo‘lmagan zaiflik",
+    "option_b": "Faqat bir kun mavjud bo‘ladigan zaiflik",
+    "option_c": "Xavfsizlikka ta’sir qilmaydigan xato",
+    "option_d": "Qayta yuklash bilan tuzatiladigan zaiflik",
+    "correct_option": "A"
+  },
+  {
+    "id": 69,
+    "lang": "uz",
+    "text": "Supply Chain Attack (ta’minot zanjiri hujumi) nima?",
+    "option_a": "Aloqa kanallarini ortiqcha yuklash",
+    "option_b": "Maqsadli tashkilotga hujum qilish uchun yetkazib beruvchi yoki komponentni buzib kirish",
+    "option_c": "Zaxira nusxalarini o‘chirish",
+    "option_d": "Administrator parolini topishga urinish",
+    "correct_option": "B"
+  },
+  {
+    "id": 70,
+    "lang": "uz",
+    "text": "Korporativ dasturiy ta’minotdagi zaifliklardan foydalanish xavfini qanday kamaytirish mumkin?",
+    "option_a": "Jurnal yuritishni o‘chirish",
+    "option_b": "Eskirgan versiyalardan foydalanish",
+    "option_c": "Yangilanishlarni tekshirmaslik",
+    "option_d": "Zaifliklarni boshqarish, yangilash va konfiguratsiyalarni tekshirish",
+    "correct_option": "D"
+  },
+  {
+    "id": 71,
+    "lang": "uz",
+    "text": "Korporativ resurslarga masofadan qanday ulanish ma’qul?",
+    "option_a": "Har qanday ochiq Wi-Fi orqali",
+    "option_b": "Tanish kishining kompyuteri orqali",
+    "option_c": "Tasdiqlangan, himoyalangan ulanish, masalan VPN orqali",
+    "option_d": "Ommaviy proxy orqali",
+    "correct_option": "C"
+  },
+  {
+    "id": 72,
+    "lang": "uz",
+    "text": "Ish kompyuteridan uzoqlashganda nega ekran qulфlanishi kerak?",
+    "option_a": "Begona shaxs ma’lumotlar va tizimlarga kira olmasligi uchun",
+    "option_b": "Kompyuter tezroq quvvatsizlanadi",
+    "option_c": "Internet sekinlashadi",
+    "option_d": "Xotira hajmi oshadi",
+    "correct_option": "A"
+  },
+  {
+    "id": 73,
+    "lang": "uz",
+    "text": "Jamoat joyida korporativ resurslar bilan qanday ishlash kerak?",
+    "option_a": "Istalgan ochiq tarmoqdan foydalanish",
+    "option_b": "Ma’lumotlarni ommaviy saytlardan uzatish",
+    "option_c": "Qurilma himoyasini o‘chirish",
+    "option_d": "Ruxsat etilgan himoyalangan kanal va qoidalardan foydalanish",
+    "correct_option": "D"
+  },
+  {
+    "id": 74,
+    "lang": "uz",
+    "text": "VPN nima?",
+    "option_a": "Viruslarni o‘chiruvchi dastur",
+    "option_b": "Himoyalangan tarmoq ulanishi texnologiyasi",
+    "option_c": "Parollarni boshqarish tizimi",
+    "option_d": "Xotirani tozalash dasturi",
+    "correct_option": "B"
+  },
+  {
+    "id": 75,
+    "lang": "uz",
+    "text": "Masofadan ishlashda ish va shaxsiy qurilmalarni nega ajratish kerak?",
+    "option_a": "Dasturlar sonini oshirish uchun",
+    "option_b": "Internet tezligini pasaytirish uchun",
+    "option_c": "Tahdidlar tarqalishini kamaytirish va ish muhitini himoyalash uchun",
+    "option_d": "Bir xil parollardan foydalanish uchun",
+    "correct_option": "C"
+  },
+  {
+    "id": 76,
+    "lang": "uz",
+    "text": "Tarmoq segmentatsiyasi nima?",
+    "option_a": "Kirish va tahdidlar tarqalishini cheklash uchun tarmoqni boshqariladigan segmentlarga ajratish",
+    "option_b": "Barcha qurilmalarni bitta tarmoqqa birlashtirish",
+    "option_c": "Firewall’larni o‘chirish",
+    "option_d": "Tarmoq marshrutlarini o‘chirish",
+    "correct_option": "A"
+  },
+  {
+    "id": 77,
+    "lang": "uz",
+    "text": "Firewall qanday vazifani bajaradi?",
+    "option_a": "O‘chirilgan fayllarni tiklaydi",
+    "option_b": "Ma’lumotlar bazasining zaxira nusxasini yaratadi",
+    "option_c": "Kadrlar hujjatlarini boshqaradi",
+    "option_d": "Trafikni nazorat qiladi va ruxsat berish yoki bloklash qoidalarini qo‘llaydi",
+    "correct_option": "D"
+  },
+  {
+    "id": 78,
+    "lang": "uz",
+    "text": "Masofadan ishlaganda ish kompyuterida noodatiy faollik sezildi. Nima qilish kerak?",
+    "option_a": "Tizim fayllarini mustaqil o‘chirish",
+    "option_b": "Mutaxassislarga xabar berish va incident bo‘yicha ko‘rsatmalarga amal qilish",
+    "option_c": "Antivirusni o‘chirish",
+    "option_d": "Tekshirmasdan ishlashni davom ettirish",
+    "correct_option": "B"
+  },
+  {
+    "id": 79,
+    "lang": "uz",
+    "text": "Zero Trust tamoyili nimani anglatadi?",
+    "option_a": "Korporativ tarmoqdan butunlay voz kechish",
+    "option_b": "Barcha xodimlarga to‘liq kirish berish",
+    "option_c": "Manbasidan qat’i nazar, har bir kirish so‘rovini tekshirish",
+    "option_d": "Faqat bitta firewall ishlatish",
+    "correct_option": "C"
+  },
+  {
+    "id": 80,
+    "lang": "uz",
+    "text": "Hodisa jurnallarini markazlashgan holda yig‘ish va tahlil qilish nima uchun kerak?",
+    "option_a": "Shubhali faoliyatni aniqlash va hodisalar o‘rtasidagi bog‘liqlikni topish",
+    "option_b": "Ma’lumotlarni maqsadsiz saqlash",
+    "option_c": "Hisoblarni avtomatik o‘chirish",
+    "option_d": "Veb-sahifalarni tezroq yuklash",
+    "correct_option": "A"
+  },
+  {
+    "id": 81,
+    "lang": "uz",
+    "text": "Noma’lum yuboruvchidan kelgan fayl bilan qanday yo‘l tutish kerak?",
+    "option_a": "Darhol ochish",
+    "option_b": "Yuboruvchini va fayl xavfsizligini ochishdan oldin tekshirish",
+    "option_c": "Faylni hamkasblarga yuborish",
+    "option_d": "Faylni USBga saqlash",
+    "correct_option": "B"
+  },
+  {
+    "id": 82,
+    "lang": "uz",
+    "text": "Noma’lum USB-fleshkani ulash nega xavfli?",
+    "option_a": "Ekran aniqligini o‘zgartirishi mumkin",
+    "option_b": "U doim tizimni buzadi",
+    "option_c": "Zararli dastur saqlashi mumkin",
+    "option_d": "Ma’lumot uzatish tezligini oshiradi",
+    "correct_option": "C"
+  },
+  {
+    "id": 83,
+    "lang": "uz",
+    "text": "Brauzer sayt sertifikati xavfsiz emasligi haqida ogohlantirdi. Nima qilasiz?",
+    "option_a": "Ogohlantirishni e’tiborsiz qoldirmaslik va sayt manzilini tekshirish",
+    "option_b": "Antivirusni o‘chirib davom etish",
+    "option_c": "Tekshirish uchun login-parol kiritish",
+    "option_d": "Sayt tanish bo‘lsa, ogohlantirishni e’tiborsiz qoldirish",
+    "correct_option": "A"
+  },
+  {
+    "id": 84,
+    "lang": "uz",
+    "text": "Katta korporativ faylni qanday yuborish ma’qul?",
+    "option_a": "Shaxsiy pochta orqali",
+    "option_b": "Parolsiz ommaviy havola orqali",
+    "option_c": "Noma’lum fayl almashish xizmati orqali",
+    "option_d": "Kirish nazorati mavjud korporativ saqlash tizimi orqali",
+    "correct_option": "D"
+  },
+  {
+    "id": 85,
+    "lang": "uz",
+    "text": "Noma’lum manbadan EXE faylini ishga tushirish nimasi bilan xavfli?",
+    "option_a": "U doim ko‘p joy egallaydi",
+    "option_b": "Kompyuterda zararli kod bajarishi mumkin",
+    "option_c": "Brauzerni avtomatik o‘chiradi",
+    "option_d": "Faqat hujjat ko‘rinishini o‘zgartiradi",
+    "correct_option": "B"
+  },
+  {
+    "id": 86,
+    "lang": "uz",
+    "text": "Tashkilotda USB qurilmalaridan foydalanishni qanday nazorat qilish ma’qul?",
+    "option_a": "Har qanday qurilmaga cheklovsiz ruxsat berish",
+    "option_b": "Faqat IT xodimlariga qurilmalarni taqiqlash",
+    "option_c": "Markaziy siyosat qo‘llash va faqat ruxsat etilgan tashuvchilarga yo‘l qo‘yish",
+    "option_d": "Antivirus borligi sababli qurilmalarni nazorat qilmaslik",
+    "correct_option": "C"
+  },
+  {
+    "id": 87,
+    "lang": "uz",
+    "text": "document.pdf.exe kabi ikki kengaytmali fayl nimani anglatishi mumkin?",
+    "option_a": "Fayl hujjatga o‘xshab ko‘rsatilayotgan, ammo bajariluvchi dastur bo‘lishi mumkin",
+    "option_b": "Bu oddiy, himoyalangan PDF",
+    "option_c": "Bu ikki zaxira nusxali arxiv",
+    "option_d": "Bu operatsion tizim fayli",
+    "correct_option": "A"
+  },
+  {
+    "id": 88,
+    "lang": "uz",
+    "text": "Korporativ hujjat havolasini tashqi foydalanuvchiga berishdan oldin nimani tekshirish kerak?",
+    "option_a": "Internetdagi barcha foydalanuvchilarga ochish",
+    "option_b": "Cheksiz muddatli kirish berish",
+    "option_c": "Hujjat parolini olib tashlash",
+    "option_d": "Qabul qiluvchi, ruxsatlar va kirish muddatini tekshirish",
+    "correct_option": "D"
+  },
+  {
+    "id": 89,
+    "lang": "uz",
+    "text": "Axborot xavfsizligi incidenti deb nima hisoblanadi?",
+    "option_a": "Rejalashtirilgan dasturiy yangilanish",
+    "option_b": "Axborot xavfsizligini buzadigan yoki buzishi mumkin bo‘lgan hodisa",
+    "option_c": "Kompyuterni odatiy qayta yuklash",
+    "option_d": "Ruxsat etilgan dastur o‘rnatish",
+    "correct_option": "B"
+  },
+  {
+    "id": 90,
+    "lang": "uz",
+    "text": "Shubhali xat yoki firibgarlikni aniqlaganda nima qilish kerak?",
+    "option_a": "Xatni o‘chirib, hech kimga aytmaslik",
+    "option_b": "Yuboruvchiga savol bilan javob yozish",
+    "option_c": "Belgilangan tartibda mas’ul mutaxassislarga xabar berish",
+    "option_d": "Xatni barcha xodimlarga yuborish",
+    "correct_option": "C"
+  },
+  {
+    "id": 91,
+    "lang": "uz",
+    "text": "Ish kompyuteri o‘zi noma’lum dasturlarni ishga tushiryapti. Nima qilish kerak?",
+    "option_a": "Axborot xavfsizligi yoki texnik yordamga xabar berib, ko‘rsatmalarga amal qilish",
+    "option_b": "Kompyuter ishlayotgan bo‘lsa, ishni davom ettirish",
+    "option_c": "Barcha himoya vositalarini o‘chirish",
+    "option_d": "Tizim fayllarini o‘chirish",
+    "correct_option": "A"
+  },
+  {
+    "id": 92,
+    "lang": "uz",
+    "text": "Axborot xavfsizligi incidentlari haqida o‘z vaqtida xabar berish nega muhim?",
+    "option_a": "Hisobotlar sonini oshirish uchun",
+    "option_b": "Dasturlarni yangilashdan qochish uchun",
+    "option_c": "Kompyuter ishini tezlashtirish uchun",
+    "option_d": "Tahdid oqibatlarini va tarqalishini cheklash uchun",
+    "correct_option": "D"
+  },
+  {
+    "id": 93,
+    "lang": "uz",
+    "text": "Logging (hodisalarni jurnalga yozish) nima?",
+    "option_a": "Vaqtinchalik fayllarni o‘chirish",
+    "option_b": "Tizimdagi hodisa va harakatlarni tahlil uchun qayd etish",
+    "option_c": "Zaxira nusxalarini yaratish",
+    "option_d": "Barcha tarmoq ulanishlarini bloklash",
+    "correct_option": "B"
+  },
+  {
+    "id": 94,
+    "lang": "uz",
+    "text": "SIEM tizimi qanday vazifani bajaradi?",
+    "option_a": "Faqat saytlarni bloklaydi",
+    "option_b": "Kadrlar ma’lumotlarini boshqaradi",
+    "option_c": "Turli manbalardan xavfsizlik hodisalarini yig‘adi va tahlil qiladi",
+    "option_d": "Barcha operatsion tizimlarni yangilaydi",
+    "correct_option": "C"
+  },
+  {
+    "id": 95,
+    "lang": "uz",
+    "text": "Incidentlarga javob berishda SOAR qanday rol bajaradi?",
+    "option_a": "Ssenariylar asosida javob jarayonlarini avtomatlashtiradi va muvofiqlashtiradi",
+    "option_b": "Barcha firewall’larni almashtiradi",
+    "option_c": "Faqat zaxira nusxalarni saqlaydi",
+    "option_d": "Server haroratini nazorat qiladi",
+    "correct_option": "A"
+  },
+  {
+    "id": 96,
+    "lang": "uz",
+    "text": "Ehtimoliy zararlanishdan keyin shubhali fayllarni nega mustaqil o‘chirmaslik kerak?",
+    "option_a": "Fayllarni umuman o‘chirib bo‘lmaydi",
+    "option_b": "Antivirus ishlamay qoladi",
+    "option_c": "Kompyuter albatta ishdan chiqadi",
+    "option_d": "Tekshiruv uchun zarur raqamli izlar yo‘qolishi mumkin",
+    "correct_option": "D"
+  },
+  {
+    "id": 97,
+    "lang": "uz",
+    "text": "Digital Forensics (raqamli kriminalistika) nima?",
+    "option_a": "Ma’lumotlarni qayta ishlash tezligini oshirish usuli",
+    "option_b": "Raqamli dalillarni yig‘ish, saqlash va tahlil qilish",
+    "option_c": "Parollarni boshqarish tizimi",
+    "option_d": "Yangilanishlarni avtomatik o‘rnatish usuli",
+    "correct_option": "B"
+  },
+  {
+    "id": 98,
+    "lang": "uz",
+    "text": "Raqamli dalillarni yig‘ishda qaysi tamoyil muhim?",
+    "option_a": "Tahlil qulay bo‘lishi uchun fayllarni o‘zgartirish",
+    "option_b": "Barcha shubhali ma’lumotlarni o‘chirish",
+    "option_c": "Dalillarni saqlash va ularning saqlanish zanjirini qayd etish",
+    "option_d": "Ma’lumot nusxalarini barcha xodimlarga tarqatish",
+    "correct_option": "C"
+  },
+  {
+    "id": 99,
+    "lang": "uz",
+    "text": "Xodim muhim korporativ ma’lumotlarni tasodifan o‘chirib yubordi. Nima qilish kerak?",
+    "option_a": "Mas’ullarga xabar berish va tiklash tartibiga amal qilish",
+    "option_b": "O‘chirilganini yashirish",
+    "option_c": "Noma’lum tiklash dasturidan foydalanish",
+    "option_d": "Qolgan zaxira nusxalarni ham o‘chirish",
+    "correct_option": "A"
+  },
+  {
+    "id": 100,
+    "lang": "uz",
+    "text": "Axborot xavfsizligi incidentlarini boshqarishning to‘liq sikli qaysi?",
+    "option_a": "Aniqlash va barcha fayllarni darhol o‘chirish",
+    "option_b": "Faqat hujumchi IP-manzilini bloklash",
+    "option_c": "Jurnallarni tahlilsiz yig‘ish",
+    "option_d": "Tayyorgarlik, aniqlash, cheklash, bartaraf etish, tiklash va tahlil",
+    "correct_option": "D"
+  }
+]

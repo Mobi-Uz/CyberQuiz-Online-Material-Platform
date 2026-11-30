@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;600&display=swap");
+
+:root{--bg:#f4f5f7;--surface:#ffffff;--surface2:#eceef2;--fg:#0b0b0e;--mute:#5f6470;--line:#e1e3e9}
+.dark{--bg:#09090b;--surface:#131316;--surface2:#1b1b20;--fg:#f4f4f5;--mute:#8d8d97;--line:rgba(255,255,255,.09)}
+
+body{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:var(--bg);color:var(--fg);transition:background .25s,color .25s}
+.font-mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+
+.t-bg{background:var(--bg)}
+.t-surface{background:var(--surface)}
+.t-surface2{background:var(--surface2)}
+.t-fg{color:var(--fg)}
+.t-mute{color:var(--mute)}
+.t-line{border-color:var(--line)}
+.t-glass{background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px)}
+.t-focus:focus-visible{outline:2px solid #e11d2e;outline-offset:2px}
+
+/* faqat bitta kirish animatsiyasi (hero) */
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes pop-in{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.pop-in{animation:pop-in .25s ease-out both}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.shake{animation:shake .35s}
+@media (prefers-reduced-motion:reduce){.rise,.pop-in,.shake{animation:none}}
+
+/* Result sahifasi */
+@keyframes cq-fall{to{transform:translate3d(var(--dx,0),110vh,0) rotate(720deg)}}
+.cq-confetti{position:absolute;top:-24px;border-radius:2px;animation:cq-fall linear infinite}
+@keyframes cq-glow{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:.6;transform:scale(1.08)}}
+.cq-glow{animation:cq-glow 4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.cq-confetti,.cq-glow{animation:none}.cq-confetti{display:none}}
+
+/* Landing */
+.hero-grid{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 25%,#000 15%,transparent 68%);mask-image:radial-gradient(ellipse at 50% 25%,#000 15%,transparent 68%)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@keyframes grow{from{transform:scaleX(0)}}
+.grow{transform-origin:left;animation:grow 1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes cq-ring{from{stroke-dashoffset:var(--c)}}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.tab-fill{transform-origin:left;animation:fill 6s linear both}
+@keyframes scan{0%{top:0;opacity:0}10%{opacity:1}90%{opacity:1}100%{top:100%;opacity:0}}
+.scanline{position:absolute;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,#e11d2e,transparent);animation:scan 4.5s linear infinite}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.grow,.tab-fill,.scanline{animation:none}}
+
+/* Media skeleton */
+@keyframes skel{0%{background-position:-200% 0}100%{background-position:200% 0}}
+.skeleton{background:linear-gradient(90deg,var(--surface2) 25%,var(--line) 37%,var(--surface2) 63%);background-size:200% 100%;animation:skel 1.4s ease infinite}
+@media (prefers-reduced-motion:reduce){.skeleton{animation:none}}
+
+/* Quiz: oq / qizil / qora kombinatsiya */
+.scope-light{--bg:#f4f5f7;--surface:#ffffff;--surface2:#eceef2;--fg:#0b0b0e;--mute:#5f6470;--line:#e1e3e9;background:#fff;color:#0b0b0e}
+.timer-block{background:#0b0b0e;color:#fff;--ring:#e11d2e;--ring-bg:rgba(255,255,255,.14)}
+.dark .timer-block{background:#e11d2e;--ring:#fff;--ring-bg:rgba(255,255,255,.28)}
+.timer-block.danger{background:#e11d2e;--ring:#fff;--ring-bg:rgba(255,255,255,.28);animation:cq-danger 1s ease-in-out infinite}
+.dark .timer-block.danger{background:#fff;color:#e11d2e;--ring:#e11d2e;--ring-bg:rgba(225,29,46,.2)}
+@keyframes cq-danger{50%{box-shadow:0 0 0 6px rgba(225,29,46,.35)}}
+@media (prefers-reduced-motion:reduce){.timer-block.danger{animation:none}}
+
+/* Inson devori simulyatori */
+@keyframes fw-drop{0%{transform:translateY(0);opacity:0}10%{opacity:1}82%{transform:translateY(var(--d));opacity:1}100%{transform:translateY(var(--d));opacity:0}}
+.fw-packet{animation:fw-drop 2.4s ease-in infinite}
+@keyframes fw-burst{0%,78%{transform:translate(-50%,-50%) scale(.4);opacity:0}84%{opacity:.9}100%{transform:translate(-50%,-50%) scale(2.2);opacity:0}}
+.fw-burst{animation:fw-burst 2.4s ease-out infinite}
+@keyframes fw-core{0%,78%{box-shadow:none}84%{box-shadow:0 0 0 0 rgba(225,29,46,.0),inset 0 0 30px rgba(225,29,46,.8)}100%{box-shadow:none}}
+.fw-core-hit{animation:fw-core 2.4s ease-out infinite}
+@media (prefers-reduced-motion:reduce){.fw-packet,.fw-burst,.fw-core-hit{animation:none}.fw-packet{opacity:1;transform:translateY(var(--d))}}
+input[type=range].cq-range{-webkit-appearance:none;appearance:none;height:6px;border-radius:9999px;background:rgba(255,255,255,.18);outline:none}
+input[type=range].cq-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:9999px;background:#e11d2e;border:3px solid #fff;cursor:pointer}
+input[type=range].cq-range::-moz-range-thumb{width:18px;height:18px;border-radius:9999px;background:#e11d2e;border:3px solid #fff;cursor:pointer}
+
+/* Landing (maket) */
+.wire{background-image:repeating-linear-gradient(118deg,rgba(225,29,46,.13) 0 1px,transparent 1px 16px);-webkit-mask-image:linear-gradient(to top,#000,transparent 85%);mask-image:linear-gradient(to top,#000,transparent 85%)}
+@keyframes pulse-ring{0%,100%{opacity:.55}50%{opacity:1}}
+.ring-pulse{animation:pulse-ring 3s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.ring-pulse{animation:none}}
+
+/* Login: muvaffaqiyat animatsiyasi */
+@keyframes draw{from{stroke-dashoffset:60}to{stroke-dashoffset:0}}
+.draw-check{stroke-dasharray:60;animation:draw .5s .55s ease-out both}
+@media (prefers-reduced-motion:reduce){.draw-check{animation:none}}
+
+/* Animatsiyalarni kamaytirish rejimi */
+html.no-motion *,html.no-motion *::before,html.no-motion *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}

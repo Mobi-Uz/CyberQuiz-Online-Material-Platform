@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #09090b;
+  --color-ink-2: #131316;
+  --color-ink-3: #1c1c21;
+  --color-blood: #e11d2e;
+  --color-blood-2: #ff3b4a;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html { scroll-behavior: smooth; background: #09090b; }
+body { font-family: var(--font-sans); background: #09090b; color: #fff; -webkit-font-smoothing: antialiased; }
+::selection { background: #e11d2e; color: #fff; }
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(225, 29, 46, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(225, 29, 46, 0.09) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, #000 25%, transparent 75%);
+}
+
+@keyframes fade-up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+.fade-up { animation: fade-up 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+.float { animation: float 6s ease-in-out infinite; }
+
+@keyframes pulse-red { 0%, 100% { box-shadow: 0 0 0 0 rgba(225, 29, 46, 0.55); } 50% { box-shadow: 0 0 0 14px rgba(225, 29, 46, 0); } }
+.pulse-red { animation: pulse-red 2.2s infinite; }
+
+@keyframes blink { 50% { opacity: 0; } }
+.blink { animation: blink 1s steps(1) infinite; }
+
+@keyframes line-in { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: none; } }
+.line-in { animation: line-in 0.5s both; }
+
+@keyframes glitch {
+  0% { transform: translate(0); } 20% { transform: translate(-3px, 1px); } 40% { transform: translate(3px, -1px); }
+  60% { transform: translate(-2px, 2px); } 80% { transform: translate(2px, -2px); } 100% { transform: translate(0); }
+}
+.glitch { position: relative; display: inline-block; }
+.glitch::before, .glitch::after { content: attr(data-text); position: absolute; inset: 0; overflow: hidden; opacity: 0.55; }
+.glitch::before { color: #fff; clip-path: inset(0 0 55% 0); animation: glitch 3s infinite linear alternate-reverse; }
+.glitch::after { color: #ff3b4a; clip-path: inset(55% 0 0 0); animation: glitch 2.4s infinite linear alternate-reverse; }
+
+@keyframes scan { 0% { transform: translateY(-100%); } 100% { transform: translateY(400%); } }
+.scan::after { content: ""; position: absolute; inset: 0 0 auto 0; height: 25%; background: linear-gradient(to bottom, transparent, rgba(225, 29, 46, 0.12), transparent); animation: scan 4s linear infinite; pointer-events: none; }
+
+@keyframes pop { from { opacity: 0; transform: scale(0.94); } to { opacity: 1; transform: none; } }
+.pop { animation: pop 0.2s ease-out both; }
+
+/* ---- Qo'shimcha animatsiyalar ---- */
+@keyframes aurora { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+.aurora { background: linear-gradient(120deg, #09090b, #2a0509, #09090b, #3b0710); background-size: 300% 300%; animation: aurora 14s ease infinite; }
+
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+.spin-slow { animation: spin-slow 22s linear infinite; }
+
+@keyframes ping-ring { 0% { transform: scale(0.4); opacity: 0.75; } 100% { transform: scale(1.7); opacity: 0; } }
+.ring-ping { animation: ping-ring 3.2s ease-out infinite; }
+
+@keyframes confetti { 0% { transform: translateY(-12vh) rotate(0deg); opacity: 1; } 100% { transform: translateY(108vh) rotate(720deg); opacity: 0.9; } }
+.confetti { position: absolute; top: 0; border-radius: 2px; animation-name: confetti; animation-timing-function: linear; animation-iteration-count: 3; animation-fill-mode: both; }
+
+@keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+.shimmer-text { background: linear-gradient(90deg, #fff 20%, #ff3b4a 50%, #fff 80%); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 4s linear infinite; }
+
+@keyframes wave { 0%, 60%, 100% { transform: rotate(0); } 10%, 30% { transform: rotate(14deg); } 20% { transform: rotate(-8deg); } 40% { transform: rotate(-4deg); } 50% { transform: rotate(10deg); } }
+.wave { display: inline-block; transform-origin: 70% 70%; animation: wave 2.4s infinite; }
+
+@keyframes tip-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.tip-in { animation: tip-in 0.5s ease-out both; }
+
+@keyframes slide-down { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: none; } }
+.slide-down { animation: slide-down 0.35s ease-out both; }
+
+
+/* ... sizning oldingi CSS kodingiz ... */
+
+/* ANTI-CHEAT CSS QOIDALARI */
+* {
+  -webkit-touch-callout: none; /* iOS */
+  -webkit-user-select: none;   /* Safari */
+  -khtml-user-select: none;    /* Konqueror HTML */
+  -moz-user-select: none;      /* Firefox */
+  -ms-user-select: none;       /* IE/Edge */
+  user-select: none;           /* Standart */
+}
+
+/* Rasm va SVG larni sudrab (drag) o'tkazishni bloklash */
+img, svg {
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+/* Faqat input maydonlarida yozishga ruxsat berish (agar kerak bo'lsa) */
+input, textarea {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
